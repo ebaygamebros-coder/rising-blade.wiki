@@ -16,6 +16,3 @@ This project utilizes a multi-database architecture with SQLite to store:
 - **Prerequisites:** Ensure you have Python 3.12+ and all dependencies installed via `requirements.txt`.
 - **Initialization:** Use the provided `init_*.py` scripts to set up the SQLite database schemas.
 - **Scraping:** Execute the `scrape_*.py` scripts to populate and maintain the local data repositories.
-
-## Contributing
-We welcome contributions to improve our scraping accuracy, database analysis, or reporting features. Please ensure all modifications follow the existing patterns and maintain the stealth configuration to respect the target platforms.
